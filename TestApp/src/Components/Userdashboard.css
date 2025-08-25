@@ -1,0 +1,43 @@
+.user-dashboard{
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    min-height: 80vh;
+    gap: 50px;
+    background-color: rgb(247, 181, 181);
+
+}
+.overlay{
+    position: fixed;
+    background-color: rgba(0, 0, 0, 0.575);
+    height: 100%;
+    width: 100%;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search-block{
+    padding: 1em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5em;
+    gap: 10px;
+}
+
+.search-box{
+    text-decoration: none;
+    height: 40px;
+    padding: 5px 10px;
+    font-size: large;
+    background: none;
+    border: 3px rgb(247, 18, 189) solid;
+}
+
+.search-box:focus{
+    border-color: rgb(153, 0, 255);
+    outline: none;
+}

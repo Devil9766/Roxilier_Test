@@ -1,0 +1,42 @@
+.owner-dashboard{
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    min-height: 80vh;
+    gap: 50px;
+    background-color: rgb(247, 181, 181);
+}
+
+
+.main-part{
+    display: flex;
+    flex-direction: column;
+    min-height: 400px;
+    justify-content: space-around;
+}
+
+.store-list-con{
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.store-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+.card-container {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.user-list-con{
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
